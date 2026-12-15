@@ -1,13 +1,47 @@
-const button = document.getElementById("glitchButton");
+document.addEventListener("DOMContentLoaded", () => {
+  const cover = document.getElementById("song-cover");
+  const audio = document.getElementById("pack-flip");
+  const status = document.getElementById("audio-status");
 
-button.addEventListener("click", () => {
+  if (!cover || !audio) return;
 
-  document.body.style.background = "white";
+  cover.addEventListener("click", () => {
+    if (audio.paused) {
+      audio.play().catch((error) => {
+        console.error("Unable to play Pack Flip:", error);
+        if (status) {
+          status.textContent = `Couldn't play Pack Flip: ${error.message}`;
+          status.hidden = false;
+        }
+      });
+    } else {
+      audio.pause();
+    }
+  });
 
-  setTimeout(() => {
+  audio.addEventListener("play", () => {
+    cover.classList.add("is-playing");
+    cover.setAttribute("aria-label", "Pause Pack Flip");
+    if (status) {
+      status.textContent = "";
+      status.hidden = true;
+    }
+  });
 
-    document.body.style.background = "black";
+  audio.addEventListener("pause", () => {
+    cover.classList.remove("is-playing");
+    cover.setAttribute("aria-label", "Play Pack Flip");
+  });
 
-  }, 150);
+  audio.addEventListener("ended", () => {
+    audio.currentTime = 0;
+  });
 
-})
+  audio.addEventListener("error", () => {
+    console.error("Pack Flip audio failed to load:", audio.error);
+    if (status) {
+      status.textContent = "Couldn't load Pack Flip. Check that pack-flip.wav is available.";
+      status.hidden = false;
+    }
+  });
+});
