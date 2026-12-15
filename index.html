@@ -1,53 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js"></script>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Killa Klown</title>
+    <link rel="stylesheet" href="style.css?v=2">
+  </head>
   
-  <title>Killa Klown</title>
-</head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
 
-<body>
+    <header>
+      <h1>KILLA KLOWN</h1>
+    </header>
 
-  <div class="noise"></div>
+    <nav aria-label="Main navigation">
+      <a href="https://instagram.com/kill.a.klown">COMICS</a>
+      <a href="https://soundcloud.com/zayn-ogle?utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing">MUSIC</a>
+      <a href="#">LINK</a>
+    </nav>
 
-  <header>
-  <h1>KILLA KLOWN</h1>
-  </header>
-
-  
-  <nav>
-    <a href="#">COMICS</a>
-    <a href="#">MUSIC</a>
-  </nav>
-
-
-  <main>
-
-    <section id="music" class="music">
-      <h2>MUSIC</h2>
-
-      <article class="song">
-        <img src="kk.png" alt="Killa Klown Album Cover">
-        <div>
-          <h3>Pack Flip</h3>
-          <audio controls preload="none">
-            <source src="pack-flip.wav" type="audio/wav" />
-          </audio>
+    <main>
+      <section id="music" class="music">
+        <article class="song">
+          <img class="song-cover" src="kk.png" alt="Killa Klown Album Cover">
+        </article>
+      </section>
+      <section class="gallery" aria-labelledby="comics-heading">
+        <div class="comic-grid">
+          <img src="comic-1.jpeg" alt="Killa Klown comic page" loading="lazy">
+          <img src="comic-2.jpeg" alt="Killa Klown comic page" loading="lazy">
         </div>
-
-      </article>
-    </section>
-  </main>
-
-<div class="container">
-  <img src="kk.png">
-</div>
-</body>
-
+      </section>
+    </main>
+  </body>
 </html>
-
-
