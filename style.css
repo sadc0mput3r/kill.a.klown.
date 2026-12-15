@@ -94,6 +94,8 @@ nav a:hover {
 .gallery h2 {
   margin: 0 0 20px;
   text-align: center;
+  font-size: rem;
+  color: #ff0000;
 }
 
 .comic-grid {
