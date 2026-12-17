@@ -128,10 +128,14 @@ nav a.active {
 .blog-post-link {
   display: block;
   padding: 1.25rem;
-  color: #ffffff;
   text-decoration: none;
   border: 1px solid transparent;
   transition: border-color 0.2s;
+}
+
+.blog-post-link:link,
+.blog-post-link:visited {
+  color: #ffffff;
 }
 
 .blog-post-link:hover,
