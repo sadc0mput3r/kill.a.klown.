@@ -39,7 +39,7 @@ nav {
 }
 
 nav a {
-  color: #cb1818;
+  color: #ff0000;
   font-weight: bold;
   font-size: 1.5rem;
   text-decoration: none;
@@ -53,6 +53,12 @@ nav a:hover {
   background: #000000;
   border-color: #ff0000;
   transform: scale(1.05);
+}
+
+nav a.active {
+  color: #000000;
+  border-color: #ff0000;
+  background: #ff0000;
 }
 
 .noise {
@@ -108,4 +114,27 @@ nav a:hover {
   display: block;
   width: 100%;
   height: auto;
+}
+
+
+.blog-post {
+  margin: 0;
+}
+
+.blog-post + .blog-post {
+  margin-top: 1rem;
+}
+
+.blog-post-link {
+  display: block;
+  padding: 1.25rem;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.blog-post-link:hover,
+.blog-post-link:focus-visible {
+  border-color: #ff0000;
 }
