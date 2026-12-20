@@ -1,4 +1,4 @@
-/* Site-wide body, header and titlestyles */
+/* Site-wide body, header and title styles */
 body {
   margin: 0;
   background: #000000;
@@ -87,6 +87,10 @@ nav a.active {
 }
 .song-audio {
   width: 100%;
+}
+.song-description {
+  color: #3f0000;
+  margin: 0;
 }
 
 /* Comic gallery formatting */
