@@ -17,7 +17,7 @@ h1 {
 }
 
 /* Front page image formatting */
-.song-cover {
+.front-cover {
   display: block;
   width: 100%;
   max-width: none;
@@ -86,11 +86,47 @@ nav a.active {
   margin-bottom: 20px;
 }
 .song-audio {
+  display: block;
   width: 100%;
 }
 .song-description {
-  color: #3f0000;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
   margin: 0;
+  padding: 0 16px;
+}
+.song-media {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.song-details {
+  min-width: 0;
+  color: #ffffff;
+}
+.song-details h2 {
+  margin: 0 0 8px;
+}
+.song-details p {
+  margin: 0;
+  color: #ffffff;
+}
+.song-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 0;
+}
+@media (max-width: 480px) {
+  .song-description {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 12px;
+    padding: 0 12px;
+  }
 }
 
 /* Comic gallery formatting */
