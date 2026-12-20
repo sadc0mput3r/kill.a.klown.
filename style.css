@@ -1,3 +1,4 @@
+/* Site-wide body, header and titlestyles */
 body {
   margin: 0;
   background: #000000;
@@ -5,39 +6,44 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   overflow-x: hidden;
 }
-
 header {
   text-align: center;
   padding: 40px 20px;
 }
-
 h1 {
   font-size: 4rem;
   letter-spacing: 5px;
   margin: 0;
 }
 
+/* Front page image formatting */
+.song-cover {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+/* Visited link styles */
 .home-link:link,
 .home-link:visited {
   color: inherit;
 }
-
 .home-link {
   text-decoration: none;
 }
-
 .home-link:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 6px;
 }
 
+/* Styles for navigation links (Button styles) */
 nav {
   display: flex;
   justify-content: center;
   gap: 20px;
   padding-bottom: 30px;
 }
-
 nav a {
   color: #ff0000;
   font-weight: bold;
@@ -47,7 +53,6 @@ nav a {
   padding: 10px 15px;
   transition: 0.2s;
 }
-
 nav a:hover {
   color: #ff0000;
   background: #000000;
@@ -55,12 +60,14 @@ nav a:hover {
   transform: scale(1.05);
 }
 
+/* Active link styles currently not in use */
 nav a.active {
   color: #000000;
   border-color: #ff0000;
   background: #ff0000;
 }
 
+/* Spiral background effect */
 .noise {
   position: fixed;
   width: 100%;
@@ -70,10 +77,7 @@ nav a.active {
   background-image: repeating-radial-gradient(white 0, #000000 1px);
 }
 
-.music {
-  width: 100%;
-}
-
+/* Audio player formatting */
 .song {
   display: flex;
   flex-direction: column;
@@ -81,50 +85,32 @@ nav a.active {
   gap: 16px;
   margin-bottom: 20px;
 }
-
-.song-cover {
-  display: block;
-  width: 100%;
-  max-width: none;
-  height: auto;
-}
-
-.song audio {
+.song-audio {
   width: 100%;
 }
 
+/* Comic gallery formatting */
 .gallery {
   padding: 24px;
 }
-
-.gallery h2 {
-  margin: 0 0 20px;
-  text-align: center;
-  font-size: rem;
-  color: #ff0000;
-}
-
 .comic-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 20px;
 }
-
 .comic-grid img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-
+/* Blog post formatting */
 .blog-post {
   margin: 0;
 }
-
 .blog-post + .blog-post {
   margin-top: 1rem;
 }
-
 .blog-post-link {
   display: block;
   padding: 1.25rem;
@@ -132,12 +118,10 @@ nav a.active {
   border: 1px solid transparent;
   transition: border-color 0.2s;
 }
-
 .blog-post-link:link,
 .blog-post-link:visited {
   color: #ffffff;
 }
-
 .blog-post-link:hover,
 .blog-post-link:focus-visible {
   border-color: #ff0000;
